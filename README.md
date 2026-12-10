@@ -22,3 +22,10 @@ To transform retail sales data into meaningful business insights through interac
 
 **Environment:** Kaggle Notebook
 
+<img width="1275" height="616" alt="image" src="https://github.com/user-attachments/assets/e1c16425-7bfe-4324-8949-f20a9725cadf" />
+<img width="1242" height="632" alt="image" src="https://github.com/user-attachments/assets/0f91e742-f4c0-4370-a24d-68178bb7d10d" />
+<img width="1292" height="672" alt="image" src="https://github.com/user-attachments/assets/4fd5e8c5-80d0-4dd8-a66c-75ff959791e9" />
+<img width="1247" height="602" alt="image" src="https://github.com/user-attachments/assets/fb2e2ab7-b362-428c-a7a3-beb661b46968" />
+
+
+
