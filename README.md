@@ -1,4 +1,4 @@
-<img width="1257" height="597" alt="image" src="https://github.com/user-attachments/assets/1dcfb6f2-cee6-4a00-b4d4-a703aec86e13" /># regional-sales-profit-margin-dashboard
+# regional-sales-profit-margin-dashboard
 # Regional Sales & Profit Margin Dashboard
 
 An interactive data analytics project built using Python to analyze retail sales, profitability, and regional performance.
