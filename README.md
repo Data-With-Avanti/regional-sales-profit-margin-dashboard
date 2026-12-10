@@ -1,4 +1,4 @@
-# regional-sales-profit-margin-dashboard
+
 # Regional Sales & Profit Margin Dashboard
 
 An interactive data analytics project built using Python to analyze retail sales, profitability, and regional performance.
